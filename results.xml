@@ -1,6 +1,14 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="32.752601">
-<testsuite name="POM3\ecommerce.spec.js" timestamp="2026-11-22T10:27:03.187Z" hostname="" tests="1" failures="0" skipped="0" time="30.353" errors="0">
-<testcase name="E-commerce shopping workflow" classname="POM3\ecommerce.spec.js" time="30.353">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="34.163876">
+<testsuite name="Assigments\moduleEndAssignment4.spec.js" timestamp="2026-11-26T17:49:31.817Z" hostname="" tests="1" failures="0" skipped="0" time="27.728" errors="0">
+<testcase name="DemoQA Form Submission Using Faker" classname="Assigments\moduleEndAssignment4.spec.js" time="27.728">
+<system-out>
+<![CDATA[First Name: Deon
+Last Name: Cronin
+Email: Marlene78@gmail.com
+Mobile: 2680125110
+Date of Birth: Sat Mar 05 2005
+]]>
+</system-out>
 </testcase>
 </testsuite>
 </testsuites>
